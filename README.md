@@ -60,18 +60,18 @@ python3 sonar86lite.py --music "/path/to/songs" --data "/path/to/data" --port 90
 
 | What | Default place |
 |---|---|
-| Songs | `Music/Sonar86Lite` in your home folder |
+| Songs | the `music` folder next to `sonar86lite.py` (Git ignores it) |
 | Playlists, history, settings (macOS) | `~/Library/Application Support/Sonar86Lite` |
 | (Windows) | `%APPDATA%\Sonar86Lite` |
 | (Linux) | `~/.local/share/sonar86lite` |
 
 ## Bring your music over from the Mac app
 
-Both use the same file formats. This copies everything and changes nothing in Sonar86. Do it before you make playlists in Lite, because it replaces them:
+Both use the same file formats. Run this in the `sonar86lite` folder. It copies everything and changes nothing in Sonar86. Do it before you make playlists in Lite, because it replaces them:
 
 ```sh
-mkdir -p ~/Music/Sonar86Lite ~/Library/Application\ Support/Sonar86Lite
-cp -Rn ~/Music/Sonar86/ ~/Music/Sonar86Lite/
+mkdir -p music ~/Library/Application\ Support/Sonar86Lite
+cp -Rn ~/Music/Sonar86/ music/
 cp -R ~/Library/Application\ Support/Sonar86/ ~/Library/Application\ Support/Sonar86Lite/
 ```
 

@@ -14,6 +14,7 @@ from . import APP_NAME, VERSION, tools
 from .web import App, make_server
 
 DEFAULT_PORT = 8686
+PROJECT_FOLDER = Path(__file__).resolve().parent.parent   # where sonar86lite.py is
 
 
 def default_data_folder() -> Path:
@@ -35,7 +36,7 @@ def is_already_running(port: int) -> bool:
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="sonar86lite", description=f"{APP_NAME}: a music player in your browser.")
-    parser.add_argument("--music", type=Path, default=Path.home() / "Music" / "Sonar86Lite",
+    parser.add_argument("--music", type=Path, default=PROJECT_FOLDER / "music",
                         help="folder with your songs (default: %(default)s)")
     parser.add_argument("--data", type=Path, default=default_data_folder(),
                         help="folder for playlists, history and settings (default: %(default)s)")
