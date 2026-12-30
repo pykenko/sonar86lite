@@ -1,0 +1,4 @@
+Put your songs in this folder, then click Reload in Sonar86 Lite (or refresh the page).
+
+Works with: m4a, mp3, aac, wav, aiff, flac, caf
+Put the files directly in here; songs inside subfolders aren't found.

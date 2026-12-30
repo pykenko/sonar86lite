@@ -19,6 +19,10 @@ py sonar86lite.py             # Windows
 
 Your browser opens at <http://localhost:8686>. Keep the terminal open while you listen, and press `Ctrl+C` there to quit.
 
+### Add your songs
+
+Move or copy your audio files into the `music` folder, then click **Reload** on the Songs page. You can also drag files into the browser window.
+
 ### Recommended: ffmpeg and yt-dlp
 
 Songs play without them, but **ffmpeg** is needed for artists, covers, renaming and AIFF/CAF files, and **both** are needed to save from YouTube.

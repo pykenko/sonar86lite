@@ -2,5 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-# Your songs
-/music/
+# Your songs stay out of Git; only the note in the folder is kept
+/music/*
+!/music/PUT SONGS HERE.txt
